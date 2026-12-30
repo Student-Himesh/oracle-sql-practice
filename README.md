@@ -14,12 +14,14 @@ It contains my SQL solutions and practice notes developed while working through 
 - SQL Operators
 - Aggregate Functions
 - GROUP BY and HAVING
-- Subqueries and Nested Queries
+- Subqueries, and Nested Queries
 - ANY and ALL Operators
-- Joins and Self Joins
+- Inner, outer, self joins and Multi-table joins
 - Date and Number Functions
 - Analytic Functions
 - ROWNUM and Record Retrieval
+  
+Alongside these questions, I also studied the SQL command categories: DDL, DML, DQL, DCL and TCL.
 
 ## Database
 
